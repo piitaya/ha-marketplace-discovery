@@ -5,11 +5,14 @@
 
 # Marketplace Discovery
 
+<!-- ha-marketplace:exclude-start -->
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/v/release/piitaya/ha-marketplace-discovery)](https://github.com/piitaya/ha-marketplace-discovery/releases)
+<!-- ha-marketplace:exclude-end -->
 
 Exploration: find Marketplace (HACS) integrations that support devices Home Assistant has already discovered on your network (Bluetooth, zeroconf, DHCP, SSDP).
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (recommended)
@@ -28,6 +31,7 @@ Or manually:
 
 1. Copy `custom_components/marketplace_discovery` into the `custom_components` folder of your Home Assistant configuration.
 2. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
